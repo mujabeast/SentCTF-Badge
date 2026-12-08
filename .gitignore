@@ -14,3 +14,9 @@ _autosave-*
 .vscode/c_cpp_properties.json
 .vscode/launch.json
 .vscode/ipch/
+
+# Local history
+.history/
+
+# KiCad lock files
+*.lck
