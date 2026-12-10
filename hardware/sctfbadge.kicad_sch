@@ -4868,7 +4868,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPST"
+		(symbol "Switch:SW_SPDT"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -4879,7 +4879,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "SW"
-				(at 0 3.175 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4888,8 +4888,8 @@
 					)
 				)
 			)
-			(property "Value" "SW_SPST"
-				(at 0 -2.54 0)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4910,6 +4910,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4920,7 +4931,7 @@
 					)
 				)
 			)
-			(property "Description" "Single Pole Single Throw (SPST) switch"
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4931,21 +4942,10 @@
 					)
 				)
 			)
-			(property "ki_keywords" "switch lever"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPST_0_0"
+			(symbol "SW_SPDT_0_1"
 				(circle
 					(center -2.032 0)
-					(radius 0.508)
+					(radius 0.4572)
 					(stroke
 						(width 0)
 						(type default)
@@ -4956,7 +4956,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 0.254) (xy 1.524 1.778)
+						(xy -1.651 0.254) (xy 1.651 2.286)
 					)
 					(stroke
 						(width 0)
@@ -4967,8 +4967,19 @@
 					)
 				)
 				(circle
-					(center 2.032 0)
-					(radius 0.508)
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
 					(stroke
 						(width 0)
 						(type default)
@@ -4978,9 +4989,20 @@
 					)
 				)
 			)
-			(symbol "SW_SPST_1_1"
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at 5.08 2.54 180)
 					(length 2.54)
 					(name "A"
 						(effects
@@ -4998,7 +5020,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "B"
 						(effects
@@ -5008,6 +5030,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5244,6 +5284,307 @@
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_FET:Q_PMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_PMOS_GSD"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "P-MOSFET transistor, gate/source/drain"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_PMOS_GSD_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905) (xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508) (xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27) (xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Q_PMOS_GSD_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6026,6 +6367,12 @@
 		(uuid "e37806fa-ac44-4eb2-b5de-9d8bb7875754")
 	)
 	(junction
+		(at 154.94 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9a8712d-c8dc-4ab7-8c21-fd16c07e55d2")
+	)
+	(junction
 		(at 41.91 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6110,6 +6457,10 @@
 	(no_connect
 		(at 146.05 127)
 		(uuid "783d5d9d-88f0-4e7b-b27e-b28a93572bb9")
+	)
+	(no_connect
+		(at 179.07 68.58)
+		(uuid "7bbe711a-6ccf-470b-a42a-c77d6ceb440e")
 	)
 	(no_connect
 		(at 146.05 147.32)
@@ -6233,6 +6584,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 49.53) (xy 156.21 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e7cbfbb-53ad-49cc-8df6-cb21d0e17e00")
+	)
+	(wire
+		(pts
 			(xy 193.04 149.86) (xy 199.39 149.86)
 		)
 		(stroke
@@ -6313,16 +6674,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 52.07) (xy 182.88 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18b5fff6-ee59-4f65-bec9-a5a6dacadd8b")
-	)
-	(wire
-		(pts
 			(xy 105.41 137.16) (xy 115.57 137.16)
 		)
 		(stroke
@@ -6370,6 +6721,16 @@
 			(type default)
 		)
 		(uuid "208f1006-1316-45e5-8cbb-d6424da5be5b")
+	)
+	(wire
+		(pts
+			(xy 140.97 49.53) (xy 146.05 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2103b375-7853-4655-86d3-e2df219c00d6")
 	)
 	(wire
 		(pts
@@ -6620,6 +6981,16 @@
 			(type default)
 		)
 		(uuid "4f214189-b46b-4b50-acb1-8515fe3d65d6")
+	)
+	(wire
+		(pts
+			(xy 168.91 66.04) (xy 154.94 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d6bbec-c2e3-4aa7-a24f-076f6f520b5a")
 	)
 	(wire
 		(pts
@@ -6933,6 +7304,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 66.04) (xy 154.94 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ef6a828-7d30-4adb-92ed-488baf546435")
+	)
+	(wire
+		(pts
 			(xy 269.24 86.36) (xy 271.78 86.36)
 		)
 		(stroke
@@ -6980,6 +7361,16 @@
 			(type default)
 		)
 		(uuid "712847aa-0ca2-4044-9f30-92f6def8ea11")
+	)
+	(wire
+		(pts
+			(xy 153.67 49.53) (xy 154.94 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "712a2b62-41d6-45a8-acc6-b622892b58f0")
 	)
 	(wire
 		(pts
@@ -7170,6 +7561,16 @@
 			(type default)
 		)
 		(uuid "8cc48353-1d04-4c31-80d6-082245953c82")
+	)
+	(wire
+		(pts
+			(xy 193.04 52.07) (xy 199.39 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e646e3e-052c-4eed-b52e-4c8deb26a25e")
 	)
 	(wire
 		(pts
@@ -7453,16 +7854,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 52.07) (xy 199.39 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb7a3d5e-c8c3-4434-9c32-05a9506eeb86")
-	)
-	(wire
-		(pts
 			(xy 41.91 148.59) (xy 41.91 157.48)
 		)
 		(stroke
@@ -7643,6 +8034,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 55.88) (xy 163.83 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9525a6a-d4f7-40b1-8371-55d474a75040")
+	)
+	(wire
+		(pts
 			(xy 241.3 265.43) (xy 251.46 265.43)
 		)
 		(stroke
@@ -7791,16 +8192,6 @@
 		)
 		(uuid "062083e2-62bd-4b50-9db7-a6680cb73860")
 	)
-	(label "VSYS"
-		(at 175.26 52.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "069ea2d8-55c5-4f03-9a65-da3f7f645f06")
-	)
 	(label "OLED_SCL"
 		(at 292.1 91.44 0)
 		(effects
@@ -7830,6 +8221,16 @@
 			(justify left bottom)
 		)
 		(uuid "12987c00-c06c-40f2-9be4-42af813883d7")
+	)
+	(label "VSYS"
+		(at 140.97 49.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21097aa9-531e-4198-98de-3014e95b81a3")
 	)
 	(label "IR_TX"
 		(at 105.41 127 0)
@@ -7991,6 +8392,26 @@
 		)
 		(uuid "5f764057-6306-4b8c-9484-094e16a37d48")
 	)
+	(label "VSYS"
+		(at 163.83 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6497af5a-92ef-4f3e-9e4f-1b8f0185020e")
+	)
+	(label "VSW"
+		(at 163.83 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6bdf42fb-333c-455c-966e-e9b6229e67f1")
+	)
 	(label "VBUS_USB"
 		(at 54.61 220.98 0)
 		(effects
@@ -8002,7 +8423,7 @@
 		(uuid "6ced90e6-d648-4072-88f4-589f2076300d")
 	)
 	(label "VSW"
-		(at 194.31 52.07 0)
+		(at 193.04 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8341,7 +8762,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 76.2 156.5148 0)
 			(hide yes)
 			(show_name no)
@@ -8469,7 +8890,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 121.92 198.12 180)
+		(at 125.73 195.58 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8480,7 +8901,7 @@
 		(fields_autoplaced yes)
 		(uuid "02c6e164-8348-46e2-af66-3909450ca455")
 		(property "Reference" "#PWR030"
-			(at 121.92 191.77 0)
+			(at 125.73 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8491,7 +8912,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 193.04 0)
+			(at 125.73 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8501,7 +8922,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.92 198.12 0)
+			(at 125.73 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8512,7 +8933,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 198.12 0)
+			(at 125.73 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8523,7 +8944,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 121.92 198.12 0)
+			(at 125.73 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8577,7 +8998,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 31.75 257.048 90)
 			(hide yes)
 			(show_name no)
@@ -8964,7 +9385,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "WEA012864L_I2C"
+		(property "Value" "1.3in OLED SH1106 I2C"
 			(at 134.62 200.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8975,7 +9396,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 132.08 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -9658,7 +10079,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 49.53 156.5148 0)
 			(hide yes)
 			(show_name no)
@@ -9738,7 +10159,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 149.86 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9820,7 +10241,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal"
 			(at 100.33 251.46 0)
 			(hide yes)
 			(show_name no)
@@ -9900,7 +10321,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 186.69 279.908 90)
 			(hide yes)
 			(show_name no)
@@ -10215,7 +10636,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 65.0748 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10383,7 +10804,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 226.06 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -10778,7 +11199,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 200.3552 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -10858,7 +11279,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 257.81 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -10940,7 +11361,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 254.9652 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -11465,6 +11886,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 173.99 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4409f1ec-9ce7-429b-801b-80a3051ea6ed")
+		(property "Reference" "SW3"
+			(at 173.99 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "POWER"
+			(at 173.99 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+			(at 173.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 173.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8a40fccc-455f-4733-a4cf-c1c8f09dbb8a")
+		)
+		(pin "3"
+			(uuid "5993e89d-f07a-4d23-bc6f-8c1e531c1879")
+		)
+		(pin "1"
+			(uuid "1e18173d-d34b-4803-9bd4-d4f54625ac50")
+		)
+		(instances
+			(project "sctfbadge"
+				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_BJT:BC847")
 		(at 203.2 186.69 90)
 		(unit 1)
@@ -11605,7 +12109,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 78.74 222.5548 0)
 			(hide yes)
 			(show_name no)
@@ -11841,7 +12345,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 177.8 237.998 90)
 			(hide yes)
 			(show_name no)
@@ -11923,7 +12427,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 87.122 271.78 90)
 			(hide yes)
 			(show_name no)
@@ -12005,7 +12509,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "OptoDevice:Everlight_IRM-H6xxT"
 			(at 204.47 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12093,7 +12597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 56.642 101.6 90)
 			(hide yes)
 			(show_name no)
@@ -12252,7 +12756,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 31.75 229.108 90)
 			(hide yes)
 			(show_name no)
@@ -12295,86 +12799,6 @@
 			(project "sctfbadge"
 				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
 					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 187.96 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d70f020-f871-4939-aacb-1b3d44db1dbf")
-		(property "Reference" "SW3"
-			(at 187.96 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "POWER"
-			(at 187.96 48.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 187.96 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5066141a-5084-40a8-80ce-5c90e0971dde")
-		)
-		(pin "2"
-			(uuid "8fb409e5-3dee-4070-bba7-5cfa1998209c")
-		)
-		(instances
-			(project "sctfbadge"
-				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
-					(reference "SW3")
 					(unit 1)
 				)
 			)
@@ -12647,7 +13071,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 105.41 245.4148 0)
 			(hide yes)
 			(show_name no)
@@ -12824,7 +13248,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 69.85 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -12906,7 +13330,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 252.4252 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -12949,6 +13373,91 @@
 			(project "sctfbadge"
 				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
 					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_PMOS_GSD")
+		(at 161.29 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c0b240a-bd5e-46c8-a198-af23d7a6e64a")
+		(property "Reference" "Q2"
+			(at 167.64 48.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "DMP3056L-7"
+			(at 167.64 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 166.37 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 161.29 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1b40ef7-54b3-4f40-bd52-cf792e3853a6")
+		)
+		(pin "3"
+			(uuid "23a3e0f6-9d55-4887-b0c4-17ef0de5d3e5")
+		)
+		(pin "2"
+			(uuid "781ad02b-c359-49c6-b687-bd9d0f942322")
+		)
+		(instances
+			(project "sctfbadge"
+				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
+					(reference "Q2")
 					(unit 1)
 				)
 			)
@@ -13143,7 +13652,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 188.468 156.21 90)
 			(hide yes)
 			(show_name no)
@@ -13223,7 +13732,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 85.09 76.708 90)
 			(hide yes)
 			(show_name no)
@@ -13538,7 +14047,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 30.48 173.228 90)
 			(hide yes)
 			(show_name no)
@@ -13838,6 +14347,86 @@
 			(project "sctfbadge"
 				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
 					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 149.86 49.53 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8559aefd-5b28-4bd0-949f-2791c95aae51")
+		(property "Reference" "R19"
+			(at 149.86 43.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 149.86 45.72 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 149.86 51.308 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 149.86 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20b30753-c031-41e4-833b-1643524a7b39")
+		)
+		(pin "2"
+			(uuid "270278c3-7815-4410-8fd8-e8acd47b1377")
+		)
+		(instances
+			(project "sctfbadge"
+				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -14266,7 +14855,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 31.75 243.078 90)
 			(hide yes)
 			(show_name no)
@@ -14346,7 +14935,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 114.3 202.438 90)
 			(hide yes)
 			(show_name no)
@@ -14427,7 +15016,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 212.09 197.358 90)
 			(hide yes)
 			(show_name no)
@@ -14507,7 +15096,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 193.04 240.538 90)
 			(hide yes)
 			(show_name no)
@@ -14665,7 +15254,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 186.69 271.018 90)
 			(hide yes)
 			(show_name no)
@@ -14983,7 +15572,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 119.888 207.01 90)
 			(hide yes)
 			(show_name no)
@@ -15301,7 +15890,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 129.2352 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -15460,7 +16049,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 223.52 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -16362,7 +16951,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 220.6752 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -16444,7 +17033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 218.1352 273.05 0)
 			(hide yes)
 			(show_name no)
@@ -16839,7 +17428,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 99.06 232.7148 0)
 			(hide yes)
 			(show_name no)
@@ -16910,7 +17499,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "103AT-2 10k"
+		(property "Value" "10k NTC B3435"
 			(at 73.66 263.2074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16921,7 +17510,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 71.12 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -17157,7 +17746,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 31.75 265.938 90)
 			(hide yes)
 			(show_name no)
@@ -17237,7 +17826,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 262.89 85.3948 0)
 			(hide yes)
 			(show_name no)
@@ -17316,7 +17905,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 199.0852 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -17564,7 +18153,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 227.0252 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -17803,7 +18392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 201.422 201.93 90)
 			(hide yes)
 			(show_name no)
@@ -17853,7 +18442,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 125.73 195.58 0)
+		(at 121.92 198.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17864,7 +18453,7 @@
 		(fields_autoplaced yes)
 		(uuid "e520bf8f-4ce4-4755-bd41-62ad680ccb7d")
 		(property "Reference" "#PWR029"
-			(at 125.73 199.39 0)
+			(at 121.92 201.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17875,7 +18464,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 125.73 190.5 0)
+			(at 121.92 193.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17885,7 +18474,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 195.58 0)
+			(at 121.92 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17896,7 +18485,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 195.58 0)
+			(at 121.92 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17907,7 +18496,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 125.73 195.58 0)
+			(at 121.92 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18003,6 +18592,85 @@
 			(project "sctfbadge"
 				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
 					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 179.07 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e67c6b25-a38c-4490-9c18-bf235d97a724")
+		(property "Reference" "#PWR063"
+			(at 185.42 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 179.07 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0e5cabe-9d36-4731-871e-22eb17251b25")
+		)
+		(instances
+			(project "sctfbadge"
+				(path "/4509aee5-715e-4644-ad80-8059e3ca5e72"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -18118,7 +18786,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 173.99 182.372 90)
 			(hide yes)
 			(show_name no)
@@ -18432,7 +19100,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 101.6 156.5148 0)
 			(hide yes)
 			(show_name no)
@@ -18680,7 +19348,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 88.9 278.13 90)
 			(hide yes)
 			(show_name no)
@@ -18771,7 +19439,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 260.35 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -19097,7 +19765,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 172.4152 124.46 0)
 			(hide yes)
 			(show_name no)
