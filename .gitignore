@@ -20,3 +20,11 @@ _autosave-*
 
 # KiCad lock files
 *.lck
+# Local KiCad recovery files and reports
+_restore_backup_*/
+*.backup-*
+*.pre-encoding-repair-*
+*.pre-placement-*
+*.bak
+*.rpt
+/sctfbadge.kicad_pro
