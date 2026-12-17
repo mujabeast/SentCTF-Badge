@@ -1,9 +1,8 @@
 # SentCTF Badge Production Review
 
-This folder contains the minimum set of files needed to review the current
-production candidate.
+CAN HELP TO SEE2 REVIEW PLSS. 
 
-## Authoritative files
+## files
 
 - `SentCTF-Badge-colour.eprj2`: current EasyEDA Pro PCB layout and colour artwork.
 - `SentCTF-Badge-production.kicad_sch`: electrical schematic reference only.
@@ -43,6 +42,3 @@ Upload exactly these three files:
 1. `SentCTF-Badge-Gerbers.zip`
 2. `SentCTF-Badge-JLCPCB-BOM.csv`
 3. `SentCTF-Badge-PickAndPlace.xlsx`
-
-The pick-and-place file contains mechanical and non-fitted rows that are not in
-the BOM. JLCPCB should assemble only the 62 parts present in the BOM.
