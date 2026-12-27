@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "author": "SentCTF",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "flashSize": "8",
+        "serialInterface": "USB_SERIAL_JTAG"
+      }
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": -154,
+      "left": 298,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-ir-receiver",
+      "id": "ir",
+      "top": -118,
+      "left": -58,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "scope",
+      "top": 260,
+      "left": -225,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "up",
+      "left": 329,
+      "top": 71,
+      "attrs": {
+        "key": "W",
+        "color": "blue",
+        "label": "UP"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "down",
+      "left": 329,
+      "top": 202,
+      "attrs": {
+        "key": "S",
+        "color": "blue",
+        "label": "DOWN"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "back",
+      "left": 234,
+      "top": 139,
+      "attrs": {
+        "key": "A",
+        "color": "red",
+        "label": "BACK"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "ok",
+      "left": 426,
+      "top": 139,
+      "attrs": {
+        "key": "D",
+        "color": "green",
+        "label": "OK"
+      }
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led2",
+      "left": 250,
+      "top": 306,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led3",
+      "left": 328,
+      "top": 306,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-neopixel",
+      "id": "led4",
+      "left": 406,
+      "top": 306,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp:8",
+      "oled:SDA",
+      "green",
+      []
+    ],
+    [
+      "esp:9",
+      "oled:SCL",
+      "blue",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "oled:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "oled:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:5",
+      "ir:DAT",
+      "orange",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "ir:VCC",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ir:GND",
+      "black",
+      []
+    ],
+    [
+      "esp:4",
+      "scope:D0",
+      "orange",
+      []
+    ],
+    [
+      "esp:5",
+      "scope:D1",
+      "green",
+      []
+    ],
+    [
+      "esp:7",
+      "scope:D2",
+      "blue",
+      []
+    ],
+    [
+      "esp:6",
+      "up:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "up:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:10",
+      "down:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "down:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:2",
+      "back:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "back:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:1",
+      "ok:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "ok:2.l",
+      "black",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "led2:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led2:VSS",
+      "black",
+      []
+    ],
+    [
+      "esp:7",
+      "led2:DIN",
+      "violet",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "led3:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led3:VSS",
+      "black",
+      []
+    ],
+    [
+      "led2:DOUT",
+      "led3:DIN",
+      "violet",
+      []
+    ],
+    [
+      "esp:3V3.1",
+      "led4:VDD",
+      "red",
+      []
+    ],
+    [
+      "esp:GND.1",
+      "led4:VSS",
+      "black",
+      []
+    ],
+    [
+      "led3:DOUT",
+      "led4:DIN",
+      "violet",
+      []
+    ]
+  ]
+}

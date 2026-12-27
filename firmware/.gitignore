@@ -1,0 +1,16 @@
+.pio/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+.pio-build.log
+build/
+local/
+# Never stage attendee data, logs, event flags, or compiled images.
+*.csv
+*.vcf
+*.bin
+*.elf
+*.exe
+*.dll
+*.jsonl
