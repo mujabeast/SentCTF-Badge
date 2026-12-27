@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>SentCTF Badge Studio</title>
+  <link rel="icon" href="front.webp">
+  <link rel="preload" href="Inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="studio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip navigation</a>
+  <header class="bar">
+    <button id="nav-toggle" aria-label="Open navigation" aria-controls="rail" aria-expanded="false">☰</button>
+    <a class="brand" href="#start" aria-label="SentCTF Badge Studio home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 10a4 4 0 0 1 5-6l2 1q4-1 8 0l2-1a4 4 0 0 1 5 6q5 9 1 15c-5 7-19 7-24 0q-4-6 1-15Z"/>
+        <path d="M9 19C9 6 25 6 25 19c4 8-20 8-16 0Z" fill="currentColor" stroke="none"/>
+        <path d="M13 16v1m8-1v1m-6 3 2-1 2 1" stroke="#202123" stroke-width="1.8"/>
+      </svg><strong>SentCTF</strong> <span>Badge Studio</span>
+    </a>
+    <div id="usb-area"><span id="usb-state">Not connected</span><button id="connect" class="primary">Connect badge</button></div>
+  </header>
+  <div id="shell">
+    <nav id="rail" aria-label="Main navigation">
+      <a href="#start">Get started</a>
+      <small>Workspace</small>
+      <a href="#profile">My badge</a><a href="#simulator">Simulator</a><a href="#art">Artwork</a><a href="#people">Contacts</a>
+      <small>Handbook</small>
+      <a href="#manual">User guide</a><a href="#hardware">Hardware</a><a href="#apps">Applications</a><a href="#develop">Develop</a>
+      <hr>
+      <a href="#firmware">Firmware</a><a href="#about">About</a>
+      <span class="club">NTU Sentinels</span>
+    </nav>
+    <main id="main" tabindex="-1">
+      <div id="message" hidden><span role="status" id="notice"></span><progress id="progress" aria-label="USB transfer progress" hidden></progress><button id="dismiss" aria-label="Dismiss notification">×</button></div>
+      <div id="view"></div>
+      <noscript>Enable JavaScript to run the badge simulator and access the local editors.</noscript>
+    </main>
+  </div>
+  <dialog id="confirm" aria-labelledby="confirm-title">
+    <form method="dialog"><h2 id="confirm-title"></h2><p></p><div class="line end"><button value="no" autofocus>Cancel</button><button class="primary" value="yes">Continue</button></div></form>
+  </dialog>
+</body></html>

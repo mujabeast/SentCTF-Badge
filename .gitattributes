@@ -2,3 +2,7 @@ manufacturing/** -text
 *.woff2 binary
 *.webp binary
 *.wasm binary
+*.cmd text eol=crlf
+*.js text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
