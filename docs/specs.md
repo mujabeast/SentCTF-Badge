@@ -25,3 +25,7 @@ Use a protected single-cell LiPo and check J2 polarity with a meter (pin 1 posit
 ## Ordering files
 
 Keep the [colour Gerbers](../manufacturing/SentCTF-Badge-Gerbers-COLOUR.zip), [BOM](../manufacturing/SentCTF-Badge-JLCPCB-BOM.csv) and [colour placement file](../manufacturing/SentCTF-Badge-JLCPCB-CPL-COLOUR.csv) together. The BOM and placements agree on 63 fitted parts: 18 front and 45 back. Do not mix these files with a different panel origin. Physical testing is still pending.
+
+**D5 changed after the order was submitted.** The BOM now uses Everlight IR15-21C/TR8 (LCSC C22357565) instead of IR26-21C/L110/TR8 (C73929). The original is a reverse-mount LED and needs a hole this PCB does not have. The Gerbers and placement file are unchanged. The schematic PDF still shows the old part number.
+
+Align D5 by polarity, not pin number: from the front, **cathode (−) left, anode (+) right**. The new LED has a wider, less focused beam, so infrared range may be shorter and still needs testing.
